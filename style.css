@@ -1,0 +1,321 @@
+
+    body{
+    margin:0;
+    padding:0;
+
+    font-family:'Georgia', serif;
+
+    background:linear-gradient(
+        135deg,
+        #fff0f5,
+        #ffd1dc,
+        #fff8dc
+    );
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow-x:hidden;
+}
+
+
+.welcome-card{
+
+    width:85%;
+    max-width:650px;
+
+    padding:35px;
+
+    text-align:center;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,0.25);
+
+    backdrop-filter:blur(15px);
+
+    border:2px solid rgba(255,255,255,0.4);
+
+    box-shadow:
+    0 8px 32px rgba(0,0,0,0.15);
+
+    animation:fadeIn 1s ease;
+}
+
+
+.welcome-card h1{
+    color:#d4af37;
+}
+
+.welcome-card p{
+    color:#555;
+}
+
+input{
+
+    width:90%;
+
+    padding:12px;
+
+    margin-top:15px;
+
+    border:2px solid #e8a0bf;
+
+    border-radius:10px;
+
+    font-size:16px;
+}
+
+button{
+
+    margin-top:20px;
+
+    padding:12px 25px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#d4af37;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+}
+
+button:hover{
+
+    background:#c49b25;
+}
+#welcome-page,
+#main-page,
+#thankyou-page {
+
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+}
+.hearts{
+
+    position:fixed;
+
+    width:100%;
+    height:100%;
+
+    top:0;
+    left:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+}
+
+.hearts span{
+
+    position:absolute;
+
+    bottom:-50px;
+
+    animation:floatHeart 10s linear infinite;
+
+    font-size:25px;
+
+    opacity:0.3;
+}
+
+.hearts span:nth-child(1){
+    left:10%;
+}
+
+.hearts span:nth-child(2){
+    left:30%;
+    animation-duration:8s;
+}
+
+.hearts span:nth-child(3){
+    left:50%;
+    animation-duration:12s;
+}
+
+.hearts span:nth-child(4){
+    left:70%;
+    animation-duration:9s;
+}
+
+.hearts span:nth-child(5){
+    left:90%;
+    animation-duration:11s;
+}
+
+@keyframes floatHeart{
+
+    from{
+        transform:translateY(0);
+    }
+
+    to{
+        transform:translateY(-110vh);
+    }
+}
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+.couple-img{
+    width: 250px;
+    height: auto;
+    border-radius: 20px;
+    border: 4px solid #d4af37;
+    margin: 15px 0;
+}
+/* Fade Animation */
+
+#welcome-page,
+#main-page,
+#thankyou-page{
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+
+/* Flower Petals */
+
+.petal{
+    position:fixed;
+    top:-20px;
+    font-size:25px;
+    animation:fall linear infinite;
+    z-index:999;
+    pointer-events:none;
+}
+
+@keyframes fall{
+    0%{
+        transform:translateY(-50px) rotate(0deg);
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(110vh) rotate(360deg);
+        opacity:0;
+    }
+}
+.couple-name{
+
+    color:#b8860b;
+
+    font-size:28px;
+
+    font-weight:bold;
+
+    text-shadow:
+    0 0 10px rgba(212,175,55,0.6);
+
+    margin:10px 0;
+}
+.love-quote{
+
+    font-style:italic;
+
+    color:#8b5a5a;
+
+    font-size:18px;
+
+    margin:20px 0;
+}
+.location-btn{
+
+    display:inline-block;
+
+    padding:12px 25px;
+
+    background:#d4af37;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:30px;
+
+    margin-top:15px;
+
+    transition:0.3s;
+}
+
+.location-btn:hover{
+
+    transform:scale(1.05);
+
+    background:#c59b20;
+}
+.see-you{
+
+    color:#d4af37;
+
+    font-size:26px;
+
+    text-shadow:
+    0 0 8px rgba(212,175,55,0.5);
+}
+.rsvp-btn{
+
+    display:inline-block;
+
+    padding:12px 25px;
+
+    margin-top:15px;
+
+    background:#25D366;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:30px;
+
+    font-weight:bold;
+
+    transition:0.3s;
+}
+
+.rsvp-btn:hover{
+
+    transform:scale(1.05);
+
+    background:#1ebc57;
+}
+.couple-img {
+    display: block;
+    width: 250px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 10px;
+}
